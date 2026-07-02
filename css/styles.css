@@ -228,7 +228,7 @@ ul { list-style: none; }
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 
 .nav-links a {
@@ -238,6 +238,7 @@ ul { list-style: none; }
   font-weight: 600;
   color: var(--text-dark);
   transition: all var(--transition);
+  white-space: nowrap;
 }
 .nav-links a:hover,
 .nav-links a.active {
@@ -262,6 +263,8 @@ ul { list-style: none; }
   border-radius: var(--radius-sm);
   border: 2px solid var(--primary);
   transition: all var(--transition);
+  white-space: nowrap;
+  min-width: max-content;
 }
 .nav-phone:hover {
   background: var(--primary);
