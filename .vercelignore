@@ -1,0 +1,7 @@
+# Deploy only the public site; tests, CI and notes stay out.
+/*
+!assets
+!css
+!index.html
+!js
+!pediatric

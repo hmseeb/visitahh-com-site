@@ -1385,3 +1385,54 @@ ul { list-style: none; }
     text-align: center;
   }
 }
+
+/* Original client logo: preserve aspect ratio. */
+.visita-original-logo {display:block;width:220px;max-width:100%;height:auto;object-fit:contain;}
+@media(max-width:767px){.visita-original-logo{width:170px;}}
+
+/* ---------- Pediatric Home Healthcare ---------- */
+#pediatric {
+  padding: 100px 0;
+  background: var(--bg-light);
+}
+
+.pediatric-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.pediatric-content .section-sub { max-width: 100%; margin-bottom: 24px; }
+
+.pediatric-list { margin-bottom: 32px; }
+
+.pediatric-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  object-position: 65% center;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 768px) {
+  #pediatric { padding: 70px 0; }
+  .pediatric-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .pediatric-img-wrap { order: -1; }
+}
+
+@media (max-width: 480px) {
+  .pediatric-content .btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+/* ---------- Pediatric section: link to /pediatric page ---------- */
+.pediatric-actions { display: flex; gap: 14px; flex-wrap: wrap; }

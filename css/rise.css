@@ -1,0 +1,33 @@
+/* Rise Pediatric Home Health Care page (/pediatric). Loaded only on that page. */
+#rise-hero { padding: 70px 0 80px; background: var(--bg-white); text-align: center; }
+.rise-hero-inner { display: flex; flex-direction: column; align-items: center; }
+.rise-logo { width: 340px; max-width: 80%; height: auto; margin-bottom: 28px; }
+.rise-title { font-size: clamp(2rem, 4.5vw, 3rem); }
+#rise-hero .section-sub { max-width: 680px; margin: 0 auto 32px; }
+.rise-actions { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+
+#rise-about { padding: 100px 0; background: var(--bg-light); }
+#rise-about .section-sub { margin-bottom: 18px; }
+#rise-about .pediatric-list { margin-top: 8px; margin-bottom: 0; }
+
+#rise-services { padding: 100px 0; background: var(--bg-white); }
+.rise-features { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 48px; max-width: 980px; margin: 0 auto; }
+
+#rise-steps { padding: 100px 0; background: var(--bg-light); }
+.rise-steps { list-style: none; padding: 0; margin: 0 auto; max-width: 1040px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.rise-step { background: var(--bg-white); border-radius: var(--radius-md); box-shadow: var(--shadow-md); padding: 32px 28px; text-align: center; }
+.rise-step-num { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #fff; font-weight: 800; font-size: 1.15rem; margin-bottom: 16px; }
+.rise-step h3 { font-size: 1.05rem; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
+.rise-step p { font-size: .92rem; color: var(--text-mid); line-height: 1.6; }
+.rise-step a { color: var(--primary); font-weight: 600; }
+
+@media (max-width: 768px) {
+  #rise-hero { padding: 48px 0 60px; }
+  .rise-logo { width: 260px; }
+  #rise-about, #rise-services, #rise-steps { padding: 70px 0; }
+  .rise-features { grid-template-columns: 1fr; }
+  .rise-steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .rise-actions .btn { width: 100%; justify-content: center; }
+}

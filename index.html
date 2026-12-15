@@ -53,18 +53,7 @@
   <!-- ===== HEADER / NAV ===== -->
   <header id="site-header" role="banner">
     <nav class="nav-inner" aria-label="Main navigation">
-      <a href="#hero" class="nav-logo" aria-label="Visita Home Healthcare — home">
-        <div class="nav-logo-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M12 2L2 7v10c0 5.55 4.84 10.74 10 12 5.16-1.26 10-6.45 10-12V7L12 2z"/>
-            <path d="M12 6v12M6 12h12" stroke-linecap="round"/>
-          </svg>
-        </div>
-        <div class="nav-logo-text">
-          <span class="brand-name">Visita Home Healthcare</span>
-          <span class="brand-tagline">Compassionate Home Health Care</span>
-        </div>
-      </a>
+      <a href="#hero" class="nav-logo" aria-label="Visita Home Healthcare — home"><img class="visita-original-logo" src="assets/visita-logo-1.png" alt="Visita Home Healthcare" width="1448" height="1086" /></a>
 
       <ul class="nav-links" role="list">
         <li><a href="#about">About</a></li>
@@ -522,6 +511,64 @@
       </div>
     </section>
 
+    <!-- ===== PEDIATRIC HOME HEALTHCARE ===== -->
+    <section id="pediatric" aria-labelledby="pediatric-heading">
+      <div class="container">
+        <div class="pediatric-grid">
+          <div class="pediatric-content">
+            <span class="section-tag">Pediatric Home Healthcare</span>
+            <h2 id="pediatric-heading" class="section-title">Compassionate Care for Your Little Ones</h2>
+            <p class="section-sub">
+              At Visita Home Healthcare, we understand that children have unique healthcare needs. Our pediatric home healthcare services are designed to provide compassionate, personalized care in the comfort and familiarity of home. We work alongside families and healthcare providers to support each child's health, comfort, and well-being while giving parents greater peace of mind.
+            </p>
+
+            <ul class="about-list pediatric-list" aria-label="Pediatric care highlights">
+              <li class="about-list-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M5 13l4 4L19 7"/>
+                </svg>
+                Personalized pediatric home healthcare
+              </li>
+              <li class="about-list-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M5 13l4 4L19 7"/>
+                </svg>
+                Compassionate, family-centered care
+              </li>
+              <li class="about-list-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M5 13l4 4L19 7"/>
+                </svg>
+                Support for children with ongoing medical needs
+              </li>
+              <li class="about-list-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M5 13l4 4L19 7"/>
+                </svg>
+                Coordination with families and healthcare providers
+              </li>
+            </ul>
+
+            <div class="pediatric-actions">
+              <a href="/pediatric" class="btn btn-primary">Learn More About Pediatric Care</a>
+              <a href="#contact" class="btn btn-secondary">Contact Us</a>
+            </div>
+          </div>
+
+          <div class="pediatric-img-wrap">
+            <img
+              class="pediatric-img"
+              src="assets/pediatric-home-care.jpg"
+              alt="Pediatric home healthcare provider gently checking a smiling young girl with a stethoscope at home"
+              width="1200"
+              height="801"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== CTA BANNER ===== -->
     <section id="cta-banner" aria-labelledby="cta-heading">
       <div class="container">
@@ -750,6 +797,21 @@
               </div>
             </div>
 
+
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-card-label">Fax</div>
+                <div class="contact-card-value">
+                  702-505-6687
+                </div>
+              </div>
+            </div>
+
             <div class="contact-card">
               <div class="contact-card-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -763,6 +825,20 @@
                 </div>
               </div>
             </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-card-label">Office</div>
+                <div class="contact-card-value">2870 S Maryland Pkwy, Suite 210,<br />Las Vegas, NV 89109</div>
+              </div>
+            </div>
+
 
             <div class="contact-card">
               <div class="contact-card-icon" aria-hidden="true">
@@ -803,54 +879,9 @@
           </div>
 
           <div class="contact-form-wrap">
-            <h3 class="contact-form-title">Send Us a Message</h3>
-            <form id="contact-form" novalidate aria-label="Contact form">
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="fname">First Name *</label>
-                  <input type="text" id="fname" name="fname" placeholder="Jane" required autocomplete="given-name" />
-                </div>
-                <div class="form-group">
-                  <label for="lname">Last Name *</label>
-                  <input type="text" id="lname" name="lname" placeholder="Doe" required autocomplete="family-name" />
-                </div>
-              </div>
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="email">Email Address *</label>
-                  <input type="email" id="email" name="email" placeholder="jane@example.com" required autocomplete="email" />
-                </div>
-                <div class="form-group">
-                  <label for="phone">Phone Number</label>
-                  <input type="tel" id="phone" name="phone" placeholder="702-555-0100" autocomplete="tel" />
-                </div>
-              </div>
-              <div class="form-group">
-                <label for="service">Service of Interest</label>
-                <select id="service" name="service">
-                  <option value="">-- Select a Service --</option>
-                  <option value="health-assessment">Health Assessments</option>
-                  <option value="medication">Medication Management</option>
-                  <option value="wound-care">Wound Care</option>
-                  <option value="chronic-disease">Chronic Disease Management</option>
-                  <option value="physical-therapy">Physical Therapy</option>
-                  <option value="occupational-therapy">Occupational Therapy</option>
-                  <option value="social-worker">Social Worker</option>
-                  <option value="general">General Home Health Care</option>
-                  <option value="other">Other</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="message">Message *</label>
-                <textarea id="message" name="message" placeholder="Tell us how we can help you or your loved one…" required></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary form-submit">
-                Send Message
-              </button>
-              <div id="form-success" class="form-success" role="alert" aria-live="polite">
-                Thank you! We received your message and will be in touch shortly.
-              </div>
-            </form>
+            <h3 class="contact-form-title">Call Our Care Team</h3>
+            <p>For service inquiries, call <a href="tel:7252053382">(725) 205-3382</a>. Online requests are unavailable.</p>
+            <a href="tel:7252053382" class="btn btn-primary">Call 725-205-3382</a>
           </div>
         </div>
       </div>
@@ -876,18 +907,7 @@
       <div class="container">
         <div class="footer-grid">
           <div class="footer-brand">
-            <a href="#hero" class="nav-logo" aria-label="Visita Home Healthcare — home">
-              <div class="nav-logo-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M12 2L2 7v10c0 5.55 4.84 10.74 10 12 5.16-1.26 10-6.45 10-12V7L12 2z"/>
-                  <path d="M12 6v12M6 12h12" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <div class="nav-logo-text">
-                <span class="brand-name">Visita Home Healthcare</span>
-                <span class="brand-tagline">Compassionate Home Health Care</span>
-              </div>
-            </a>
+            <a href="#hero" class="nav-logo" aria-label="Visita Home Healthcare — home"><img class="visita-original-logo" src="assets/visita-logo-1.png" alt="Visita Home Healthcare" width="1448" height="1086" /></a>
             <p>
               Visita Home Healthcare is dedicated to providing compassionate, professional home health care services — so your loved ones can recover and thrive in the comfort of home.
             </p>
@@ -932,6 +952,8 @@
           <div class="footer-col">
             <h4>Contact</h4>
             <ul class="footer-contact-list" role="list">
+              <li class="footer-contact-item"><span>Fax: 702-505-6687</span></li>
+              <li class="footer-contact-item"><span>Office: 2870 S Maryland Pkwy, Suite 210,<br />Las Vegas, NV 89109</span></li>
               <li class="footer-contact-item">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
                 <a href="tel:7252053382">725-205-3382</a>
